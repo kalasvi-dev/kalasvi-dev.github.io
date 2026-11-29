@@ -1,0 +1,57 @@
+/* Shared look for DinCheck sub-pages, matching the app and the home page. */
+:root {
+  --bg:#03050C; --card:rgba(15,22,40,.78); --card-solid:#0E1528;
+  --border:rgba(110,150,255,.16); --border-strong:rgba(91,155,255,.45);
+  --text:#EEF3FF; --soft:#C9D4EA; --muted:#9FB0CF;
+  --blue:#1D5BFF; --blue-deep:#1747D6; --blue-bright:#2463FF; --cyan:#00B2FF; --cyan-text:#9BEBFF;
+  --amber-text:#FFC56B; --green:#2ED3A0;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; overflow-x:hidden; }
+body::before { content:""; position:fixed; inset:0; pointer-events:none; z-index:-1;
+  background:radial-gradient(600px 420px at 10% -5%, rgba(29,91,255,.45), transparent 70%), radial-gradient(520px 380px at 100% 10%, rgba(0,178,255,.22), transparent 70%); }
+h1, h2, h3, .brand { font-family:"Space Grotesk", Inter, sans-serif; letter-spacing:-.02em; }
+a { color:var(--cyan-text); }
+img { max-width:100%; display:block; }
+
+header.nav { position:sticky; top:0; z-index:10; backdrop-filter:blur(14px); background:rgba(3,5,12,.72); border-bottom:1px solid var(--border); }
+.nav .wrap { max-width:1120px; margin:0 auto; padding:0 16px; display:flex; align-items:center; gap:12px; height:64px; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:var(--text); text-decoration:none; }
+.brand img { width:34px; height:34px; border-radius:10px; }
+.nav .links { margin-left:auto; display:flex; gap:22px; }
+.nav .links a { color:var(--soft); text-decoration:none; font-weight:500; font-size:15px; }
+.nav .links a:hover, .nav .links a[aria-current] { color:var(--text); }
+@media (max-width:560px) { .nav .links { gap:14px; } .nav .links a.hide-sm { display:none; } }
+
+main { max-width:760px; margin:0 auto; padding:48px 16px 72px; }
+.eyebrow { color:var(--cyan-text); font-weight:600; letter-spacing:.12em; text-transform:uppercase; font-size:12px; }
+h1 { font-size:clamp(32px, 5vw, 46px); line-height:1.1; margin:10px 0 8px; }
+h1 .grad, .grad { background:linear-gradient(90deg, #5B8CFF, var(--cyan)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { font-size:1.35rem; margin:44px 0 10px; padding-top:18px; border-top:1px solid var(--border); }
+h3 { font-size:1.05rem; margin:22px 0 6px; color:var(--text); }
+p, li { color:var(--soft); }
+.muted { color:var(--muted); }
+strong { color:var(--text); }
+ul { padding-left:22px; }
+li { margin:6px 0; }
+li::marker { color:var(--cyan); }
+
+.summary, .card { background:var(--card); border:1px solid var(--border-strong); border-radius:20px; padding:20px 22px; margin-top:24px; box-shadow:0 20px 50px rgba(0,40,160,.25); }
+.summary ul { margin:10px 0 0; }
+
+.scroll { overflow-x:auto; border:1px solid var(--border); border-radius:16px; background:var(--card); margin:12px 0; }
+table { width:100%; border-collapse:collapse; font-size:.95rem; }
+th, td { text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--border); color:var(--soft); }
+tr:last-child td { border-bottom:0; }
+th { color:var(--cyan-text); font-weight:600; font-size:.85rem; letter-spacing:.04em; text-transform:uppercase; background:rgba(29,91,255,.12); }
+
+.btn { display:inline-flex; align-items:center; gap:10px; padding:13px 20px; border-radius:16px; font-weight:600; text-decoration:none; border:1px solid transparent; }
+.btn-primary { background:linear-gradient(135deg, var(--blue-deep), var(--blue), var(--blue-bright)); color:#fff; box-shadow:0 10px 30px rgba(29,91,255,.4); }
+.btn-ghost { background:var(--card); border-color:var(--border-strong); color:var(--text); }
+.cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+
+footer { border-top:1px solid var(--border); padding:30px 0 44px; color:var(--muted); font-size:14px; }
+footer .wrap { max-width:1120px; margin:0 auto; padding:0 16px; display:flex; flex-wrap:wrap; gap:12px 26px; align-items:center; }
+footer a { color:var(--soft); text-decoration:none; }
+footer .right { margin-left:auto; }
+@media (max-width:640px) { footer .right { margin-left:0; } }

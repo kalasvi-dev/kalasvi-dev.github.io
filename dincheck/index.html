@@ -3,51 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DinCheck</title>
-<meta name="description" content="DinCheck: leave-home checklist and daily home-services register.">
+<title>About DinCheck</title>
+<meta name="description" content="DinCheck: leave-home checklist with reminders and a daily home-services register.">
+<meta name="theme-color" content="#03050C">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
 <style>
-  :root { --bg:#ffffff; --text:#14181f; --muted:#5a6475; --line:#e3e7ee; --accent:#1d5bff; --card:#f5f7fb; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#03050c; --text:#e8ecf5; --muted:#9aa5ba; --line:#1c2438; --accent:#6f9bff; --card:#0c1222; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 1.9rem; line-height:1.2; margin: 0 0 4px; }
-  h2 { font-size: 1.2rem; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
-  h3 { font-size: 1rem; margin: 20px 0 4px; }
-  p, li { color: var(--text); }
-  .muted { color: var(--muted); }
-  a { color: var(--accent); }
-  ul { padding-left: 22px; }
-  li { margin: 4px 0; }
-  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-top: 20px; }
-  .summary ul { margin: 8px 0 0; }
-  table { width:100%; border-collapse: collapse; margin: 8px 0; font-size: .95rem; }
-  th, td { text-align:left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; }
-  .scroll { overflow-x: auto; }
+  .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px; }
+  .shots img { filter:drop-shadow(0 20px 40px rgba(0,60,255,.3));
+    -webkit-mask-image:linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 4%, #000 80%, transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 4%, #000 80%, transparent);
+    mask-composite:intersect; }
+  @media (max-width:560px) { .shots { grid-template-columns:1fr 1fr; } .shots img:last-child { display:none; } }
 </style>
 </head>
 <body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon-192.png" alt="">DinCheck</a>
+    <nav class="links">
+      <a href="../#features" class="hide-sm">Features</a>
+      <a href="./" aria-current="page">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:cares@kalasvi.com">Help</a>
+    </nav>
+  </div>
+</header>
 <main>
-<h1>DinCheck</h1>
-<p class="muted">Leave home without forgetting anything.</p>
+<div class="eyebrow">About the app</div>
+<h1>Leave home <span class="grad">without forgetting</span> anything.</h1>
+<p class="muted" style="font-size:18px">DinCheck is a leave-home checklist with reminders, plus a daily register for the services that come to your door.</p>
 
 <div class="summary">
 <ul>
-  <li>A quick checklist before you step out: keys, wallet, phone, and switch off the gas, lights and fan.</li>
-  <li>A reminder at your leaving time, with a voice that says "Time to leave" in your language.</li>
-  <li>A daily register for milk, newspaper, water, maid and more, with the monthly bill worked out for you.</li>
-  <li>No account, no login. Your records stay on your phone.</li>
+  <li><strong>Leaving checklist:</strong> keys, wallet and phone to carry, and gas, lights and fans to switch off.</li>
+  <li><strong>Reminders:</strong> at your leaving time, with a voice that says "Time to leave" in your language.</li>
+  <li><strong>Home services register:</strong> milk, newspaper, water, maid and more, with the monthly bill worked out and ready to share on WhatsApp.</li>
+  <li><strong>Private:</strong> no account and no login. Your records stay on your phone.</li>
 </ul>
 </div>
 
+<div class="shots">
+  <img src="../assets/01-today.webp" alt="Today screen" loading="lazy" width="560" height="929">
+  <img src="../assets/02-leave.webp" alt="Leaving checklist" loading="lazy" width="560" height="929">
+  <img src="../assets/05-bill.webp" alt="Monthly bill" loading="lazy" width="560" height="929">
+</div>
+
 <h2>Help</h2>
-<p>Questions or problems? Email <a href="mailto:cares@kalasvi.com">cares@kalasvi.com</a>.</p>
+<p>Questions, problems or ideas? Email us and we'll get back to you.</p>
+<div class="cta">
+  <a class="btn btn-primary" href="mailto:cares@kalasvi.com?subject=DinCheck%20help">Email cares@kalasvi.com</a>
+  <a class="btn btn-ghost" href="../">See all features</a>
+</div>
 
 <h2>Privacy</h2>
-<p>Read the <a href="privacy.html">DinCheck privacy policy</a>.</p>
-
-<p class="muted"><a href="../">Kalasvi</a></p>
+<p>Read how DinCheck handles your information in the <a href="privacy.html">DinCheck privacy policy</a>.</p>
 </main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="../" style="font-size:16px"><img src="../assets/icon-192.png" alt="" style="width:26px;height:26px;border-radius:8px">DinCheck</a>
+    <span>by Kalasvi</span>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:cares@kalasvi.com">cares@kalasvi.com</a>
+    <span class="right">© 2026 Kalasvi</span>
+  </div>
+</footer>
 </body>
 </html>
