@@ -1,0 +1,4 @@
+{
+  "android": "1.0.16",
+  "note": "Latest DinCheck version live on Google Play. The app shows a New version available banner to anyone below this. Bump only after a Play release reaches 100%. iPhone reads the App Store directly."
+}
